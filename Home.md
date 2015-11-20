@@ -8,7 +8,7 @@ Welcome to the B-Tag-2015 wiki!
 * Nr.3
 
 ##Aufgaben in Berarbeitung:
-* Nr.4 Niclas
+* Nr.4 Niclas, Josua
 
 ##Austehend:
 * Nr.5
