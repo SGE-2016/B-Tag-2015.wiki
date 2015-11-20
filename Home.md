@@ -9,6 +9,7 @@ Welcome to the B-Tag-2015 wiki!
 
 ##Aufgaben in Berarbeitung:
 * Nr.4 Niclas, Josua
+* Nr.5a) Andreas, Thomas
 
 ##Austehend:
 * Nr.5
