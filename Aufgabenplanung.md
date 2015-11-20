@@ -11,7 +11,7 @@ Welcome to the B-Tag-2015 wiki!
 
 ##Aufgaben in Berarbeitung:
 * Nr.5 Andreas
-* Nr.6 Josua
+* Nr.6 Josua, Thomas
 * Nr.7 Niklas
 
 ##Austehend:
