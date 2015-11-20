@@ -7,13 +7,13 @@ Welcome to the B-Tag-2015 wiki!
 * Nr.2
 * Nr.3
 * Nr.5a)
+* Nr.4
 
 ##Aufgaben in Berarbeitung:
-* Nr.4 Niclas, Josua
 * Nr.5 Andreas
-* Nr.6
+* Nr.6 Josua
+* Nr.7 Niklas
 
 ##Austehend:
-* Nr.7
 * Nr.8
 * Forschungsauftrag
