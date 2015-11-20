@@ -10,11 +10,10 @@ Welcome to the B-Tag-2015 wiki!
 * Nr.5a)b)
 
 * Nr.7
-
+* Nr.8
 ##Aufgaben in Berarbeitung:
-* Nr.5,3c) Andreas
-* Nr.6 Josua, Thomas
-* Nr.8 Andreas
+* Nr.5c) Josua
+* Nr.6 Josua, Thomas, Andreas
 
 ##Austehend:
 * Forschungsauftrag
