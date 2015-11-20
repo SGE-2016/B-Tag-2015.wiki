@@ -14,7 +14,7 @@ Welcome to the B-Tag-2015 wiki!
 ##Aufgaben in Berarbeitung:
 * Nr.5c) Andreas
 * Nr.6 Josua, Thomas
+* Nr.8 Andreas
 
 ##Austehend:
-* Nr.8
 * Forschungsauftrag
