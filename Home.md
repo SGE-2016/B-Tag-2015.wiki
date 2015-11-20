@@ -12,7 +12,7 @@ Welcome to the B-Tag-2015 wiki!
 * Nr.5a) Andreas, Thomas
 
 ##Austehend:
-* Nr.5
+* Nr.5b),c)
 * Nr.6
 * Nr.7
 * Nr.8
